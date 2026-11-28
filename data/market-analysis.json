@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:50:03.668717+00:00",
+  "generated_at": "2026-11-28T18:32:21.605712+00:00",
   "method": "Free rule-based market intelligence recalculated from the live crude-oil headline feed. No paid API or AI API required.",
   "periods": {
     "24h": {
@@ -7,7 +7,7 @@
       "bias": "Neutral",
       "score": 51,
       "confidence": "Low",
-      "summary": "Recent crude-oil headlines remain mixed, with 4 materially relevant signals in the selected window. WTI direction can change quickly as OPEC+, inventories, demand and geopolitical supply risks develop.",
+      "summary": "Recent crude-oil headlines remain mixed, with 2 materially relevant signals in the selected window. WTI direction can change quickly as OPEC+, inventories, demand and geopolitical supply risks develop.",
       "bullish_case": "Supply disruption, tighter inventories, OPEC+ restraint or geopolitical escalation would strengthen the upside case.",
       "bearish_case": "Higher production, inventory builds, weaker demand or easing geopolitical risk would strengthen the downside case.",
       "drivers": [
@@ -15,19 +15,19 @@
         "Geopolitics",
         "Opec+ Policy"
       ],
-      "headline_count": 4
+      "headline_count": 2
     },
     "7d": {
       "label": "NEXT 7 DAYS",
       "bias": "Neutral",
-      "score": 59,
+      "score": 58,
       "confidence": "High",
       "summary": "Recent crude-oil headlines remain mixed, with 13 materially relevant signals in the selected window. WTI direction can change quickly as OPEC+, inventories, demand and geopolitical supply risks develop.",
       "bullish_case": "Supply disruption, tighter inventories, OPEC+ restraint or geopolitical escalation would strengthen the upside case.",
       "bearish_case": "Higher production, inventory builds, weaker demand or easing geopolitical risk would strengthen the downside case.",
       "drivers": [
-        "Geopolitics",
         "Supply",
+        "Geopolitics",
         "Opec+ Policy",
         "Inventories"
       ],
@@ -36,9 +36,9 @@
     "1m": {
       "label": "NEXT 1 MONTH",
       "bias": "Bullish",
-      "score": 63,
+      "score": 62,
       "confidence": "High",
-      "summary": "Recent crude-oil headlines show a positive supply-risk bias, with 19 materially relevant signals in the selected window. New supply disruptions, OPEC+ restraint or tighter inventories could extend upside pressure.",
+      "summary": "Recent crude-oil headlines show a positive supply-risk bias, with 20 materially relevant signals in the selected window. New supply disruptions, OPEC+ restraint or tighter inventories could extend upside pressure.",
       "bullish_case": "Supply disruption, tighter inventories, OPEC+ restraint or geopolitical escalation would strengthen the upside case.",
       "bearish_case": "Higher production, inventory builds, weaker demand or easing geopolitical risk would strengthen the downside case.",
       "drivers": [
@@ -47,7 +47,7 @@
         "Opec+ Policy",
         "Inventories"
       ],
-      "headline_count": 19
+      "headline_count": 20
     }
   }
 }
