@@ -1,6 +1,351 @@
 {
-  "updated_at": "2026-12-16T14:55:19.241905+00:00",
+  "updated_at": "2026-12-16T22:29:03.471986+00:00",
   "items": [
+    {
+      "title": "Dollar Soars on Crude Oil Strength and Higher T-Note Yields - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSDdzdkhFUmpJM1NBUXdtVmxISVFtZ3pjbExMQjFJZ0ZrTEtBMVRYUjdsU0t5bEFoMDRvbVNnY2Z1Z1pwWDVLcEdYVWRwNlNvcjhDdzZ1ZUlFSmhvX01WbzVsTU5GOXlseW9lZ29SdGN2NDZZMFJxMjVpRER2VWk4RXR2ZkotYkFLVzNIanpmd0cyQQ?oc=5",
+      "published": "2026-12-16T22:17:00+00:00",
+      "source": "Nasdaq",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "EIA: US crude oil inventories down 2.1 million bbl - Oil & Gas Journal",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGxkUzlVM2VNSFl3UjJNb200TG1Gc2x3Y3JiWUk5UVhUeTBiNEhoa1NsNUZCXzVha2I4VS1hWEd3V2VIVmxIeDk2dmozU25CODc3VDA3YWx2bk1hYXVPWF9kOUlUeXBJYm9faGpLYmh3RnRnMEltWVVnOS1EQzhaTEhJQ1NkSlJKVHdNUzUyNEFlTlhncWFRQW9TV01zZ0RUb0tEWWRVUFdZeUQyWHNJT21nbEd6R1Jj?oc=5",
+      "published": "2026-12-16T20:56:50+00:00",
+      "source": "Oil & Gas Journal",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies Amid Fresh Attacks In the Middle East - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMTEzMkpUUzVnRjFGaF9seHdTQjNYQkI3aTkzbF9UbldtLS1vTlp1STFleDYtSy1udjNYWkJvOThsN0hsMXpqSnpVX3lBQ3F5X3V6emNFQ1pBT2lzeDROVlNhRnB6aTk4dlNIR1pSZU9iTHl1RFk0TU4yY0tMeE8wOTRkVlkwSmRiakRBcEtYcnFiU1V5ZUl1NmpPZ1Z3djZ4TXBPVms3YVgtT1VzbFNBeXdJTzdLU0kwLS1OdGdhdDhhaHRxcVdTbkVuV2VXUXF3bVBlZmd4aw?oc=5",
+      "published": "2026-12-16T20:37:32+00:00",
+      "source": "FXEmpire",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "published": "2026-12-16T20:15:54+00:00",
+      "source": "Reuters",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "Argentine crude oil exports surpass soybean meal in value for first time in decades - DatamarNews",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMFM1Z1ctZHdpbVZQUTFuRUx6SlJMVEJURGhPcUM2SmdGWWp1OWRlT3dOcEd0WUZGYV9xNFpVVXlfRlRxVGhtMU8xRDRIVzNOQlQtOWxQSUVPN1pyaG1taEVRczU4NUU0V0ZuUFI4N3hTcm1oZ0s1R05nLTk0RzBBSXI4TXJYVG9CbVhhQUhNY3M3ajhzMVcyNVZYZEFfeVdSTmk0ODB3M19QaFM1aDY4eElJc21XRnJs?oc=5",
+      "published": "2026-12-16T20:10:17+00:00",
+      "source": "DatamarNews",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "OPEC Pushes Back Against IEA's Oil Glut Forecast for 2027 - Caspian Post",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3gxRlJIZUxDM09HWGJRRHhsQ2VxSkNxTnB3VFk0TjliZGdUa2cwN1R4cWFwZXVRNGV2N1BrYl8xZWFGTnhtdXB2V050cThITFRhQlE5bnl1Sy0xUnF0UlpQMnlfV3dTc2VkejFOc1JDLWJGS2JRVG1VZ2plZ19ZUFJqOTFNam5lcXBXdkE2c3RIUQ?oc=5",
+      "published": "2026-12-16T20:01:23+00:00",
+      "source": "Caspian Post",
+      "category": "Crude Oil",
+      "tags": [
+        "OPEC"
+      ]
+    },
+    {
+      "title": "Crude Oil Soars As Concerns Of U.S.-Iran Re-escalation Increase - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckN5TG8wWWU4ajk0V2liT1FUcHpGRVFoaU41ZThsQ0Q0elpqQVhNb2tJV2ZGTmlhVHpodVhtcm00cGpOZXJQSmx1bWlMRFNXa0pvRjF0NUJpY0NMc09sWVFybzNnczdXOFAtdW1KTFBQZHFUc2NYbWFvYm1BZ0h0NkFtUkx3Smdhd2pINUtpRFo?oc=5",
+      "published": "2026-12-16T19:50:00+00:00",
+      "source": "Nasdaq",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "Supply"
+      ]
+    },
+    {
+      "title": "Crude oil hits 4-month low despite West Asia tensions: What falling prices mean for India’s economy, inflation and rupee - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZ0U1ZkNhR2VaLWFjMlV6U1pJOWkwTnZQU2lOejBaUTBGRXg1ZTBkT1hYaS14NmppcVVDQ2RncnRxQmNpb0UtcFh5RThQS3J5YmRDVUlfYnV2Zm15VHJrdkFRS3Y1UHRzMVFYTU5sVmlxdXppaDFXSFBoYlExU2JtNDltdlhWY1QyMk9VWkRKczRma1EyS3dfd0tmekJNTW83QllWSjRyX3BkdjMyOHZMaVBzYmpRclViaUUyMnNqV0x4c1pENUtSbk9NSFR6SmExTU1sdGwwSXNiQ0xXZ00ycGd6dGNVWWQzM2FjRFZ5d3VKSWlHY0hFYTZaYlNIWkdVeElfTNIBigJBVV95cUxNamZSTUJGWE9hQzlXVldZbE1JVTMxelRJdnJueGZENHRDbTU0dlppVVdjU09wWENuaWdMTFdOV01xbVQxcE91VlpkRUdFR3NYUTZacFlSUjgtNFRXY1l3ZGtpV3hRS0RSMGVyYUpMMWFvOXZJcm1ZZExPRXFUYU5iVklPTm9Xb3huS0t3Y0VlMElPaUN0b2tUb2FmSXN0c1loSGcyREtjakt4T3ZnX3ZwYkcwTHNvOThrdE9Vc3VKNGRLYUV2NzBfMDlLUEo5TWZLel93QVdJb0hIZk9hQktIUTBTWjBuNWN3c3pjTEYtOFBTZThnVXJua3ZmY1MtQlJSU1ZhY1V4bHZLZw?oc=5",
+      "published": "2026-12-16T18:49:16+00:00",
+      "source": "Livemint",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "Gold Slumps As USD Advances Following A Surge In Crude Oil Prices - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEI1WUE5bkc1YTdIMGlLcWJoOUxBRmdZb25sMkJINTRfSFl2SE9fZDk0XzNPbzh0b01YdFdqczZwbzRGZDNmbER3MGZqYTg0a3NlV0JhalAtUkJrM2prdTFrNzlxRDYyRG1WdFhuRnJkSjN3bGR1UWwyYlAtQzJoYUJMLVVZV292aEJNd09LbWs4VmM?oc=5",
+      "published": "2026-12-16T18:41:00+00:00",
+      "source": "Nasdaq",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "Pakistan reduces fuel prices despite slight surge in crude oil rates, supply risks - Arab News PK",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMEpWYUdvQkt0RFlKcndicWk2WGZXUUpYODkwYkJFQ0Y4NGZpVWlZX0RjMm16TkZ0S2VhWmh0OEc0YTA1OUJBZHJ4Yng0d3FXN3hsS1pieUtxSm55VWp2MWZXOFJlbzlROU1NZEk5ekZNcW51STRlbTJhTjlkOEdjTG9ucGM5NS1LdU15QmhOSUZpblhSckxKOGpabVprMm5JOWExQTFsT0NzVHhweGtWREpPbjEwSGdkQUFUODVNbw?oc=5",
+      "published": "2026-12-16T18:28:55+00:00",
+      "source": "Arab News PK",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "Supply"
+      ]
+    },
+    {
+      "title": "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGIyMzZyMGdLRTlJNFNNVzVoeXlBWk95ZzBEZVZmaEtQMVgzYlRrTDdsTGRwZDZfa2NUdzdETGtDeVhUQ0U4Y0NSWWNBa1V1c0poMXlhZTFLbE91TTY0ekpsQlE0X1Fzd1BCV3RnVEpYeXRyd1BLZWtaT0Jlc2lHRzdCYmlMTC1UUFhSa1R1OVduT2V3dk41OW9GdkFBaDRCRXBmMDNR?oc=5",
+      "published": "2026-12-16T18:17:17+00:00",
+      "source": "Benzinga",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "Why Is Oil Up Today? WTI Crude Jumps 3.15% to $78.48 After a Surprise Drop in U.S. Stockpiles - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeEpxeTE2NkJ6c2NBVkpSU2Nlcm9FbVplZnVvMGdlQ1QtUmpta1pfYlFBU1QwSm9DLUY5VmNWaHljejl3WV9XWWNGYU1fOVdleTI0WDZWMjdTekpSc1VuS3Zkb0tHN0Q1UllLdVRXTEszbFhua1BQdDVyX3hWNUE2aWtvZDZVeEd5akIyNDl3RDFTMGZTNUNGa1VOVEZwVGJWNVY1TmxQbXljdFRjUWIxTnU5WQ?oc=5",
+      "published": "2026-12-16T18:13:37+00:00",
+      "source": "Around Prague",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "Dollar Rallies on Euro and Pound Weakness and Crude Oil Strength - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0k2aUN1SDlucmt6aEFCRlhlc2FGTVJrWFlKenZ1LWtyQVFKQzkxMm4xbnlRRVZhYnVaUU81YVlJcmVZeDhnSnNYdlBWemZiWFgxZkNvZDZwelZLNmtkYkVaeFNTV0tuM1pRSGthclVnYzRTN2lXT1dvVFJGOUhGMUlIeXFtbjhYMmYwXzBUMFZUYkx1alVlRg?oc=5",
+      "published": "2026-12-16T18:08:00+00:00",
+      "source": "Nasdaq",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "WTI jumps over 3% on Middle East tanker attacks, US crude inventories fall - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUZ6Sk1qb25IV05lR0R3clFydDM0Ymt3Ry1wLUw5UzlHQWpVdC03NDJoQWhoemhobFVjX25Dc1dZSlZPbXk0M2tGU3B5SWNONjd0aFlTSGEtMFBGSGxicy1kMXVTNHpEWklIdlJheWVoZTE3RjJtMTJISjlFVmpFRGtTb3c5Z0RaZUlqdTlaY3pJQUJmTEJJLUJldUtkdVZQcnRCTTdUc3k3eThEMnZVNlRnYm81dw?oc=5",
+      "published": "2026-12-16T18:06:22+00:00",
+      "source": "FXStreet",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "WTI Rebounds 0.8% to $76.68, Brent 1.0% to $84.01 on API Draw; $80 and $90 Back in Play - TradingNEWS",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFZrUUhDcGpWWm9kNnA2T2pLdEU1V0RrUjhNU0xtZk1paF9UZEJvYzR5ODRJNzI5bl96bzN0eHZTOFduSWVTNGQtNjNEWm9xRjAxemlLNFdIREZoYjU3N0ZPZ3RCb2EzdlBuMnByTDRCeDhqOWlndVl1UmNnYkp2QXExckg3M3ZtbS1lMlJqOVVIM0s4MzhBWThrX1czcnplNXkxSkg1M1lzX2VtN3F6M2J3bXI?oc=5",
+      "published": "2026-12-16T17:47:30+00:00",
+      "source": "TradingNEWS",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "Crude oil bounces above $78 after surprise inventory draw. Can buyers clear the 100-hour MA? - investingLive",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTM1TkQ1aVlhaENtakpjSjFPMi1jU01IU2ZlbmktdnJ3Zk1PMEVqMTI0ZFpkR3k5YjlQV21yZm1TcEg3bGhuNWRPNUpUWXJKMGh1SkZGaHVxSnJOdlc3b3NGWXRQZkh3QjhjN1lQX0pZYVl6WDNpNm1wZV9fWlVFampGX2xhTWhvY3ZjbTI2eEY1RmVCdTZwcFp1ZllETGRXaGY2d2FPalhKZlpfTDlkRXhPOXg0eGpxVTZwR1I4aWJEUVd0Z3Rr?oc=5",
+      "published": "2026-12-16T17:15:02+00:00",
+      "source": "investingLive",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3NQOENSV0NYcVo0aDJCSUFyWHgtaEl2LUw3NlFWWkdCOW9BUERpS0dPU05LbE9YNXRJa2RhV1FrOEhFOHFPd3BlZnZKUVJ6bnlER0hmYzVzTnVLM2hnbDRiY2NqTGdpOEpESEZORjhCTnRrejFtcWE2YzRKT2RzNGlHLURuQ0NjNnR4bFQtRU5HSUs0eUYxUmJlc1QxTDZNRWIteXdtSkYwbkZMckxabTY5cw?oc=5",
+      "published": "2026-12-16T16:44:53+00:00",
+      "source": "Bloomberg",
+      "category": "Crude Oil",
+      "tags": [
+        "OPEC"
+      ]
+    },
+    {
+      "title": "U.S. Crude Oil Stockpiles Post Weekly Decline - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejhHRDYybE03N3VXU1lHamV5YThlbFFueFRiNE45NVRHb3ItM1JBWEdVT1BOclBuMHZhcEllRDhXcjlHMl9IYUR0b29HUVRZb0YxWDZpb01PR1RNVWk0Y2JQd19JeDVLS1EtUVE0ZW1BaTgxSGJNUkdYX1FQQkQxdVMxVHlhQnNjM1ItbTdWYk5fd2dkaDAyTw?oc=5",
+      "published": "2026-12-16T16:37:12+00:00",
+      "source": "WSJ",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "EIA: US crude oil inventories down by 2.1M barrels - Forex Factory",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQamVPUmZzdUdkdV9ZdXZlbWJlRVczcHg2TExqaHIzM0p0NVZhM1JoZ3dtSk45UTJiSzJPcEI0alZ3ZDBDRV9ad2xKbmRaa2tldkU0NGFRSmVBWHNPVll5R2xUcURYTWtkS0dreDJBek5hYnVrX0I3THNyMXh1OGZNWTVjaTZKT21KWlHSAY8BQVVfeXFMTkZnMG15ZE5KY3d0TURSTEZBa3lMMHNacnc5R3VGdmpnSkd5eXlmY25faXBGcHFiRm1zVW1ydkZ1c0NtUkc3VXZ4dW5VRElSWVpmTnJWTHBDR3A5Q1lnLW0tdlhEOFAxWHItUUIySmRjeWJuTnE3R2MybHJUZmNELTdlUkFBWFRnNHJVcEZIYUE?oc=5",
+      "published": "2026-12-16T16:00:22+00:00",
+      "source": "Forex Factory",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "OPEC’s resilience test: Who can survive an oil price collapse? - Kuwait Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmR1Y1pHZkpEakhPZkJCLTN2UTdpektoZG9nUWNWUUlhdzY2a0VzcFBBeUVmRXJZaUM2VlYxT3BFYl9NX3MxcVd6dGJBdWxQNTJjWFZ1X1QzTE9JNEJnUXlCWGlleFYxcWhfcGd4SHVLZnU3cHBkM1NHMGZvWURXMzNzSVVTd0hKZk96WE1SeWtJU09vSGIzcExtNWZrOEIzQl9fb1JUY0xfeWPSAa8BQVVfeXFMTlZ0bkdoMXNfV1hCOUhoNjBQS0ZfdzZVUjRYdms3LXdxUHNEZUpiRzFnbXBfN1JnLTViRUx0VlUwb2g4b3FwVW5Gc0xZT1ZQNlJhd1BocGlYTkh0SjV4RmlSU3ZoTVNVaDl1cXAyVXZwNTdiTmNDTzNJajdTU0tjUjdUdXlfd25td1dndUpPWldYOC04cmN5OW5jc2dHREYwbjlMRzVmcWRxMXhQb0hFTQ?oc=5",
+      "published": "2026-12-16T15:53:22+00:00",
+      "source": "Kuwait Times",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "OPEC"
+      ]
+    },
+    {
+      "title": "EIA Cushing Crude Oil Stocks Change (Dec/11) -0.257M (Prev. -0.530M) - Newsquawk",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd1piOTBTRGJqV01lTUNTZGhtT3lic2FlNVY2MzN1VFh6UlNBX0ZYSThvbFBJZmowS09QYm8xZzVMVE9JMDF4OEpmSlJ1YWd0dy1mb3dsNXU4cW83a2llcEllamQ4WjJKLUpxOVhmaVRqM3RpbGVSTDVwQ3dJc1FrNDdHcjM0cGdlT3NLVjdkVGNqaVktUjB3aUdlYjU?oc=5",
+      "published": "2026-12-16T15:50:00+00:00",
+      "source": "Newsquawk",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "US EIA Crude Oil Stocks Change (Dec/11) -2.074M vs. Exp. 0.9M (Prev. 2.360M) - Newsquawk",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjNiY1BKN2M2Z1BaOVpEaFd3Mi1KYlEtVWFCdURCd1VDN3Q2QWlnNHFWTFlBaUZ0eUpTYmdzeDdOdzRQY0dIZTVjbVNIQUJiTWRVenR6YVczcmdYV19vakgxM09ZSTlqcUVwRm5WT0loN3VPcHR4TTJIZUliQnJiZFB3VG5vS2c0OGVwUTI2YUxFbklpdTdKSl9ZanZpZkNpaFlF?oc=5",
+      "published": "2026-12-16T15:50:00+00:00",
+      "source": "Newsquawk",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "US EIA Crude Oil Imports Change (Dec/11) -1.690M (Prev. 0.920M) - Newsquawk",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTUJ1NlY1Vk1oSW5JOGk4bHNyQ3lwQ1ZWalg3a3RERFcyQmtyRDRFSVBXcE5Ndm5jVWhmczhBMVNNNUUwLW1faEMwOGdUVDhaZkpiVWJSbVYtT1RKTDQxc28wWVJyRUFVYWdiZTd5TmdLQlZHV2RwQ1FIaEhtUXFoWWd6c3RlZXdYaWx2UzRLNndBSjJrcWc?oc=5",
+      "published": "2026-12-16T15:50:00+00:00",
+      "source": "Newsquawk",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "US Oil Inventory Rise Falters - Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53YUVzUEVVUW05LUo3WDJ3SkxkZnhIVU9FbVZhT3J6Rk1XQVVRS09VX21EUDEySEJXOW14aFBnZVpNR05vamNPOVBpcERidVRmdFRZdTc5SkgzLXZoWEFRNk0tYWRkYWFNQUExdU9veHNFQ1hmTDIwM0NGWUE?oc=5",
+      "published": "2026-12-16T15:45:00+00:00",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "Crude oil inventories drop sharply, defying forecasts - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjhJdVZOV05qOWxSbVdWeEtDa01sdDNUNkQxekdNZHV2bk1ZUWxtek9ndi1Pc3VVb2dDNlR4djh6amRJckFqMGtxNVE0dmpBZ2RwZmZPSHRVQzV0RDBLa1Nqenc5X3loV1lpZ19TTTFFVnF1aXVNTzFEeGI3N1g4T2xhVlVBWEh2TEE0Q3cwWWFrVkFaTWE0TFd6enhwNUhsazVkaEFqRkZ1dzF3N3M2RGZFOWNiSHc?oc=5",
+      "published": "2026-12-16T15:43:36+00:00",
+      "source": "Investing.com",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "U.S. Crude Oil Inventories Unexpectedly Fall By 2.1 Million Barrels - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzV5eHVTSG5vRVhxRE5HZUVtSzh1WFJ5bkZZQnAxcUczRGVKVVZkWmNUdGVkMzVrTmRiWmJpaXVlcTRVWk9oS3FzWEpLM1J2cm5jbkdRX3pJTGNpbGM0SVhneHI1b0dGYmFFM0J6WmF5TWZLOGZCbTc0QzNQNm84enB1ZVQ3akNTV1RTRmZoLXI3LWdpbTFQZQ?oc=5",
+      "published": "2026-12-16T15:38:00+00:00",
+      "source": "Nasdaq",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "Evening update for Crude oil -16-12-2026 - Economies.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUZrU2tVMXpHRU5PMWxSSll6N2FobG91eTZyNENkb3lONVN1VVBrQUlyLXNEdHl1ckd1RFlfMDFuY2F3dXlvQWh2Q0ZYMEZNckhmNGdSY2N3U0RlVlcwUlZKNVZXbldTampUbThrTmM5Q3hIbHNDRS1Hc2ZPdGk0bWdpQVFKZE83cGwwUVdvamRUYUIzMzc2c3VIOFZaeEE?oc=5",
+      "published": "2026-12-16T15:35:08+00:00",
+      "source": "Economies.com",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "EIA: US crude oil inventories down by 2.1M barrels - Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVlpU0NNYUROUzJMdkdnazluMUo1MG9HNVZhUHNBS0pNaVN2X2NJMHRPX0ZZa0RiRktrdjlSZWZrRUJxVDZuM04zYmpWZFRWLXkxeDZFcmd4SktsazNEaGZIakFvR3V1Y0QtLU9HcVVRYV8yQVlLRFlOSjJyOF9HNzc4d1NMcWNJVTM1RzYxQWN4QS1kWjkwV0lVTQ?oc=5",
+      "published": "2026-12-16T15:33:00+00:00",
+      "source": "Breakingthenews.net",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "Crude oil bounces off four-month lows on escalating Middle East tanker attacks (USO:NYSEARCA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm95SGJRMC1ya2hhY1FDZHJLcUpqUXdkZnM1QTJnMHY3R25nSUNQNjYwQkxIWVNibGItbFVWcFRWa0hIbVhOajU3TnpKR0pCSnpkMmRTMTY1SVpnc2hBOEpmXzdwUWp6MVB5djVweFZKMS01S19rbmtIa0Q3WmJxdUFxTTZORVY0RDFqQnlVV2F6Vnllamw5QnA1dTVLREFmUFJRbEhqdjF2cjlacHBrZjZCUW5QTVk?oc=5",
+      "published": "2026-12-16T15:30:12+00:00",
+      "source": "Seeking Alpha",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "India's Crude Oil Imports Slump 16% to Three-Month Low - Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGRGeHhWMVY2amNZY2Y3OXFRVlJQS0x0Y1haaU51TjlMY3hnZF9SU2E3NjV3MkVFdE9XTFhUMkZmMUM1aGg3Z3VJVmpLNVFZVE9mTWx1ZzQyX2hxVER5bEVzaEE1X0J0cENMRkVuYlR5Wi1lYUF6SFhrM1ZvUDN1aElIU3luRzhpc2Rnb3JtZFNHNzJyLUtNM2dMNE90Q3NtZ3FIak9HdDJvZVVO0gGyAUFVX3lxTE1DeUJIWmhrbHZpZU95UkF2NTF3bzFZYWJJOTlGR2wtNTlENjlpellpTkZRNzcwT0dmNjBLX0pSbGpCU29IOTZCVWs4X3RVNzJrVjJlLWhGdjgybHRtNTFmOG9yY05zT2o2Q1R1VzNPeUhOTTdaelFnaUxsOGg0RU1aMENwTnQwNTNWMF9KRFJGbGswelV2cUowRlFMVHF0TUFlM2w2X2gxQjVPTTdCQ0xUWlE?oc=5",
+      "published": "2026-12-16T15:30:00+00:00",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "US EIA CRUDE OIL INVENTORIES -2.1 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. +2.1 MLN MARKETS EXPECTED) - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNb0RHRGFFaHcwenlDS1dJRTdNYkN4ZzUtM1pPSnJnckdhcXg2UjFtUnE3TllhSm40V2NOMnl0aWZFZTB0MTFJUGd2YkJiZE9ubzBjRllrOFNjejg5ZVF1TGFkN1FMLXpYYmREZ21tN3NiVVR5VWJrUmVyeExOVjRGUUlUZjU4aVlsY2F6WlhEZ2tya3oxcWQ0OEYwYm04STcxR1BJQnQybGt0dC1RbU1UTHFKVFdKcEhCekpWUEtxaHZKcWtBQnVFN0ItSy1pRDdTajJ2Z1lWLVdvSXJzMllEczRlUG1qcC1mREtsYkpCWjNNVGtCRjZtWA?oc=5",
+      "published": "2026-12-16T15:30:00+00:00",
+      "source": "TradingView",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI",
+        "EIA"
+      ]
+    },
+    {
+      "title": "OPEC Chief says there is absolutely not any oil surplus expected, speaking to Al Jazeera; UAE exit doesn’t make a big difference to OPEC - Newsquawk",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLXVXTjBnX0Vsd0IxbG1kdVUzcnNOU0tjOUkyNnhwc200ZFVRZkp3NndiRGd1SlpNNHlORk1PUHRKNUhOQmRYaHRvVVlvTHFlbmg0SW15SXliTFFzUUhhVGtGVmJHdERLTU1mV1A2R0ZKcWRvY3Z0TzBWZWRlajZ6MWRQUGxTUVhHdFFLc2hkejVMMnpyb0N5LXZIV0JrQUZW?oc=5",
+      "published": "2026-12-16T15:01:39+00:00",
+      "source": "Newsquawk",
+      "category": "Crude Oil",
+      "tags": [
+        "OPEC"
+      ]
+    },
+    {
+      "title": "India-US trade deal may boost crude oil, LNG imports and fuel exports: S&P Global Energy - ET EnergyWorld",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYTBUd0lwekxZZTFHcFhxMnRkM3BDcDJxMzhndVBKN2RCd2xER2M3b19nZWwyZ1NfYVdZQU5jTGsyNWxIdUEtcnd4Z0JMU1l2ZlM5eWhsalVnejZyb1Q1VHBQVmhOelk0bFl6WG5La1o3WjIxU2kwWlBtMGFOMGpQS1J4MGtrbVNnbS1XSlZXODJZLXRIZXBEVlVxbDhXSXp4TGJtaVZadHhrc21wTmZNeVl4X1ktZkZQcFNxdFhmQVpPbFg4LUE0V3FaY2tJcnhNOWxBQjVKN21MamdfX3ZUZTZXeFZuUFFnTTRoMNIB8gFBVV95cUxPa01kekkzZV9GNDc4OVZta05XYjNlTUNRZnJfYzdMM19tY2paajBOckJ0NVZUSlNyaHFHazFaTF9JLVgyOXNBWlEyNFEtVFhza2RHT05hZzhDYmNKTFlHN29GUHBuZzNHWXNTN3BwbXozTGZDUnJueTh3dzZCQjVaV2hBbzZGbVljWTY0WHhuLXh2TWV1NWtrcTBuUE5ua2ZkdlJUQUowRXRpMURyRnVRN3haTENzV05qVGQyanZETFhiOXJSbUZXMHh6ZGRNMnNpS19WbXl0MzBjam1oSlluR3dnVDNQMGcwNFNTTW5meGhudw?oc=5",
+      "published": "2026-12-16T15:01:00+00:00",
+      "source": "ET EnergyWorld",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
     {
       "title": "OPEC Chief: There is absolutely not any oil surplus expected - Forex Factory",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORE0zMXZwdVFSOWNvY3ljaUNjN0ZueVgxcS1kU2RSWDFBM1pYN2Vqa05YQWVFVE1SWEliZE15ZjFqeWp3UjNDR01STGFFSE9uU0ZTeGxlRHpGSkFuZFpYdXloSm5QeWVseTFXRVF3WmctekZrRklCMzVmZjBWNmZ0U0ctb0RnUWdxT2F2QtIBkgFBVV95cUxOaUdFRUpXRWd4RzFndWRYN2cxX0FldWo5TmlCM1FQVXpNUklxeHRfUGlra0EzWUExQ1Q0Q0Nfc0VOeGpYZTNxV29SRnpCa2d6eG9XeHlZd1JaZlNfY2F3d2pzZEE0R3dnbnVaUjdLdW5tNHZaRTF3am1YTjdjZm1QZEM0SXNiNGN4a0dvVEQzNG1IUQ?oc=5",
@@ -12,6 +357,27 @@
       ]
     },
     {
+      "title": "Saudi Oil Supply Rose as OPEC and Saudi Arabia Reported Opposite Production Trends: 5 outlets compared - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYjZnb3NZSXQ1cmR0WG9GZTdFT2pPZVZORHFPa3BmMHptVGo0NzhMV2taVGNaYk5jR2pRZlZzaUV2TGVzakViakVSWXg1YlFaeGUxaTJGZFA5NnViOVBLTEEyaVJmSENwazdXMWJRMGd6RVVzNjZ0MC1DTm5LRVhFTXZDenh1dDYxX0h4bjk5ZjE4eThhdmN5b1YzSVRXMXJXNXB2VmxjNkVZVmktVG82Qmp6bjk2MHBGUzNTZklBR05mZFB3Vjk5Zld6dFFHb2tob3dYS3c4TU95SWFkQm1wcXlSck1PeGRYaVE?oc=5",
+      "published": "2026-12-16T14:23:48+00:00",
+      "source": "NewsCord",
+      "category": "Crude Oil",
+      "tags": [
+        "OPEC",
+        "Supply"
+      ]
+    },
+    {
+      "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU1WN0wxSGhsdDI1eUo2Y0ZPTE16emVZWG5zZ3R0MVo1N0twYkQ2NDExLURhN3BHLWRwZGdLSFJ0SFdEb1JVMXdBOFpEaWVtc3AxbER1Ylh3VWhGOGFocVkzcEhlSUY2bjFPdmlyLV9qZ1JTTl9ma2hPd0MtV1I1MHBUMF9PdFE4R3BTSGR3Y0E?oc=5",
+      "published": "2026-12-16T14:20:06+00:00",
+      "source": "Yahoo Finance",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
       "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmRFeHdQd3gwYWlpQ3Nfd3NWZ1ptN1AxcG5NSnNydkN2dnc2Qnp2RWNKcFpFQmFHdENMZXFYVXBJZVpqeEJSeUFkS21BbnJNejJYVl9LaHhETnhOTjI0LXNRS09BVGlhT3ZwMGx6NDN0bkNCdXg2ZHNDa1pkQnJLczhIOVFGcnBFeU1nN0JUZ3g4c0djMWlxbFhvTmVqdUJ5clpUbnh4LWZ5UU01dWtWS2ZQNGNJUDUzbWxWWEZ3aEE?oc=5",
       "published": "2026-12-16T14:20:00+00:00",
@@ -19,6 +385,16 @@
       "category": "Crude Oil",
       "tags": [
         "WTI"
+      ]
+    },
+    {
+      "title": "OPEC expects global oil demand growth of 2.6 million bpd in 2027 - Trend News Agency",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iZThwZ3g4eDhqclVLT3RsSS04a1UyYmROVXBQZ1pCYjFqcFVUd1Y1cmdTeEpNN1p6Uk13WWhxN2JkYlFGQzRqeEFCREZkSGZE?oc=5",
+      "published": "2026-12-16T13:29:03+00:00",
+      "source": "Trend News Agency",
+      "category": "Crude Oil",
+      "tags": [
+        "OPEC"
       ]
     },
     {
@@ -44,7 +420,7 @@
     },
     {
       "title": "Crude oil futures rise marginally tracking global trends - ET Auto",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUHpZSENfWV9JYWQ5ZFlDMHRRQmZiTlR6WEkweUxxOGxhU0ZnYVVEc3EzeWFTa1VESUtDdjRIeUdhcThoaVllQjVKZEQtOVRnQXhzSll2c19oOTA3UGswNV83cjAyQWZBSEpCdTk2dnI0eThoLUxZek4zeUVOaDB2Yy1NUTlFRW16UTdhSzBWb0NTQ1dnM3NKU2Nna2tQdEhWQlZydWtZLUk4VGtLRGg5WW1TODlqT2JpMkUxNTMtbTZaVEc1T3pscnhoSEx1RTB5d3dra2RIVVJCUlFkWnJpalc2V0x3aWZyaGFRLWZxZXVoQXYtVlE4T04wdGlPSEXSAcsBQVVfeXFMUEFFRGREYm9aXzFIaUpjdnBvbVlNRHBkQlNGZzExbEdmQWNwdkFSSUQwQndtY3BWMHRVekFCRXgtdmRIcm9tallkMTNIczFSRHpLU3NwTFQxWm4yQXdKMkRFYUk5MXdSa0dIdjlEX3ZuQTBURjAyZVFVeGllLUVlZnFRc3l0SXJLQlpWak10LXp3c2dlYV8wbm14OTFOWTdPY3Q2NldjUzFxUkJlQ1NIa1pxYS1zNU9uNVF2UmUwcXBfNEE2RVJUTGVnWTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTjVmZFhsOFlRdjNPVHhmR1NpNFBhekRyRGJIQlVtRDd5dU5yQjR2cWs0VGRxRUV0ZndKUlVnTE0zamdZWWViLWpsaDBuMkF1NkNhYk5CM1J1cVM0QWp3ZmJhN0dDeG16MTFFV2FxY1ZjTUtVY2hpYlhEOUQ5Z1FRVG54Wkx0bzZ0OTRnQUh3eHhDRXYxUmV5Zi0teEcyWk9sLXpoSmhSSUk0UFFpcEl1Rmp3cE1wa2V0RUdpdFl1WGtOelRPc1HSAcsBQVVfeXFMUEFFRGREYm9aXzFIaUpjdnBvbVlNRHBkQlNGZzExbEdmQWNwdkFSSUQwQndtY3BWMHRVekFCRXgtdmRIcm9tallkMTNIczFSRHpLU3NwTFQxWm4yQXdKMkRFYUk5MXdSa0dIdjlEX3ZuQTBURjAyZVFVeGllLUVlZnFRc3l0SXJLQlpWak10LXp3c2dlYV8wbm14OTFOWTdPY3Q2NldjUzFxUkJlQ1NIa1pxYS1zNU9uNVF2UmUwcXBfNEE2RVJUTGVnWTQ?oc=5",
       "published": "2026-12-16T13:03:00+00:00",
       "source": "ET Auto",
       "category": "Crude Oil",
@@ -63,40 +439,19 @@
       ]
     },
     {
-      "title": "Recap 2026: The Year in Crude Oil - www.engine.online",
+      "title": "Recap 2026: The Year in Crude Oil - https://www.engine.online/",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oLXNHQjllVWl1cWliaTluRHZLMk1KOW0zOGdQUUVwdnI5TXpzN1NqU2htZVdVVkhXdU5PSUZObzlxdzNZT3BwY0pjNVk1UWVibjAyVnZWS0oyRjRkX3Fib0w1dVRXeGROSzBjM09SeVU0M2lROTU0?oc=5",
-      "published": "2026-12-16T12:33:20+00:00",
-      "source": "www.engine.online",
+      "published": "2026-12-16T12:33:02+00:00",
+      "source": "https://www.engine.online/",
       "category": "Crude Oil",
       "tags": [
         "WTI"
-      ]
-    },
-    {
-      "title": "Did Oil Hit Its Lowest Close Since August as WTI Settled at USD 76.08 and Brent at USD 83.17? - kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOVZ3X2RQdmFBekNqUFNqWXRwUm1SaldsaXRmeEpvRzBGc2QyREsybmROM0gwSzBOSUNtdG1wQ3I2MHBzb2doZWgydS1yMzlKRVR6UkdtblRxOE40UmpGM3dTbzl6RzhMdE5lNkdRai1rS0prOHpsNS0tRFRWWm1MV3lvaWZ0dTZWQ2hNcGNLZHp2cEdxNG1TRWlHV3l3eXJHQWE0S2FQTGY3TkdCYldfNEJUMXBpNW42SVN6c19n?oc=5",
-      "published": "2026-12-16T12:30:00+00:00",
-      "source": "kalkine.ca",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "NUPRC denies allocating crude oil to shut-down Port Harcourt refinery - Business News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONElmMm52NTVab3RqT29RcHdVMEhoc0w1WlBoaVpERlFoUDN6NjNPNXBReFlTLW1hV1haZXBNMmRhZkktX2lFbHNGUnNLZzhiWUJvY1BWa3IyeFg5TkI0eTcwLUsxMFFKaXVXSnJTamZ5bjBzX0hwcHd3bHNTOXZhRG90el9vTGlGMWZKcG9TVnpkZVB0cXZOMWFwSW14RHRDeloyVUFEOEpDSTZERWRtOURKbTlrTndoR0E?oc=5",
-      "published": "2026-12-16T12:16:30+00:00",
-      "source": "Business News Nigeria",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI",
-        "Supply"
       ]
     },
     {
       "title": "India-US trade deal to benefit LNG, LPG imports more than crude oil flows - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOTJkQkNjNHg4RjJVcXpOZEZzdHBkLVVZX2pIREVhb2NiY1BFWjV0LU9yTDJ1X3F5eTVLYnE5MjBoRWhYLU9RVHpialhyUy1UMmdoVnBXeExid2VhWnhJR0ZuR1pUUzNNdWwxVl9LR3cxR3VMS0ZONGRGeVFzUlEyaEg5X2NEME9DZXJoWEdsSmQ1Z3FfY2llNGt0WkU4Q0FJajRaLWEyZ2p2TTlmLUxZdUlGNEJQbk04dHgtekVaUEZDTHo4dmdjRThyWTVJM2wzakotbUlR0gHbAUFVX3lxTE5SVmFLLWI1V0xYNmdtbkdvZmJTLWFqZzd0SG83VXFrX0xEczJjZXNwQk52Y2thNVBKZEoxN09SRU9ScDhVcEVnTTdPNkJ1WWQyRlhkSjM5TGdBTHRfQ19YeDh4TVRIZjEwM1VSdGktcENBMmpscUxISmlTOWNQNkRRaUpzWXotbHB5NHo3ZWhGSDV2c0lZM2hXWFZZWG9nNFJSaUNiaWU5R0pPV1p0OVN2cy1zUl9qZ0Z6UmR2aE5YNndtb1lUVGNZenlRMDY2OFV3Qng1VGVuQlc0VQ?oc=5",
-      "published": "2026-12-16T12:10:32+00:00",
+      "published": "2026-12-16T12:10:23+00:00",
       "source": "Business Standard",
       "category": "Crude Oil",
       "tags": [
@@ -114,30 +469,10 @@
       ]
     },
     {
-      "title": "India's crude oil imports fall nearly 16% in November to three-month low amid easing fuel demand - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZnNJOENTRTEtZkluckZuQmthakM0OVlkT2JCNTBLcU9BazNZOHlRVUxHVTVva1h1S1pYTjVnOWtBVFNNRUdBbzBkVU9LakEyMlZaOW5vcWVKakpPYVRmYUo1ajBodnBSZExaYVJ4amppSDkxdEZ2YVBfSDhlZ1AwYWd2UFFvazFKeEJ2Q2pralFKTjFRRktWcjltUG83X2NUV1FfbUlUZ2ZaS3o2OVl5Sk5lUHZYMi1Ka1dMTFdIOWhYc0otR2czRHdxal9nMmVncTBIbGtBRmJsX1dfQ0JGMTZNVVNVQUsweWUyQnhSQWtSU1llV0RycWdBYmVvOXRlQVHSAYcCQVVfeXFMTXU0UXIwUF9pUzIybE5pYXcwa3F3eDdFUGU2NWYxU0ZxSHBGczh0bHBjdFhWX2doSzIyU1pnMU8waG5KX2NWLUdLSkw5Vk8zZ2oxek1GWjJBRXZzamMzVWJvOFRzNEY3THNfVUJFUkw1MlZDYW9mVXpfS2pua0ZtNktxaFJWQ0FTU0pKXzJrNXlKZ3h5OGpFNlpSZGZWakIzbE1nSjRPNWxhQ3Q5NU1acHRIVDNrZ0g5VTRUZUZBeGo4VUVfMkxqemkwVEMwMDA4LWx2Z1FsOU15VzB1NEd5T1RzT3lWZWMyWkZvOTlQZ2Rwd0phYVJvNWhCRmtpYlYySzRCbEhVTlE?oc=5",
-      "published": "2026-12-16T11:52:04+00:00",
-      "source": "The Economic Times",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
       "title": "Forecast update for crude oil -16-12-2026 - Economies.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbEVCTU9mdUdhbTMxSlIxZlNvbW5mV0JFM3l1ekc4T1pILWI3S1gwSDdRblpfaEVyU2tGQ2N3WXJlVDZjYU9xaTRVRUhMNXU4QUsteGtrWDY4eDNTQ29iUGN0Y2RoUWxLeVhvelJMbWVJaV9Na0FxT2hxY3lNN0ZWNUtCMkJHY0hLWlNaejhsQ25xdmlZaVdtT2JsM3NZVEdq?oc=5",
       "published": "2026-12-16T11:26:17+00:00",
       "source": "Economies.com",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "Indias crude oil imports decline 16% in November, hit three-month low - The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVTBiY0dQT2NhQnBISTdqLW9sdFBVTHhWRW5URWVHa2UzX2NiNU9fVmJaRWU1LWVhTFc0N3BuV2RKY0hNVGFvSVhrVjdJZy1FSFdXbGJsTzBXVTN1NjY2SW1qNVd1NHVNY3hSVHhZdlVTY2VTSVJDNGNOWk9HYmIyUUFaYVd1VDFFZl9qdmlCMWdtY1l4cHhOWnh1QTdFYnN4N0Q4SC1XX3JVVGRmZ2ZZedIBtAFBVV95cUxPc0w1NG05TWxrN1hxQ1FicTBMWmRONjF5cnlfZzFpMlNzb3pSWl9XV1FJWTlPRW1TR0ExTGN0ZUl3QUFNdnBGQjc1UzhydTBiNS1IWGZmUTZrNHFaZEtnTWpuMExpRDhXNkNFbU5KM2pUZ0dxS25EY0NPQURWdjN3WTlfbXI3aVpHZGRDb0g2ZExYcHE3LTBfam0teE1LNnFfcFpkZEtXODAybUVYNndfYnlEcWY?oc=5",
-      "published": "2026-12-16T11:13:45+00:00",
-      "source": "The Tribune",
       "category": "Crude Oil",
       "tags": [
         "WTI"
@@ -164,20 +499,10 @@
       ]
     },
     {
-      "title": "Will wTI crude oil hold above $74.64 support amid range-bound trading conditions? - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9MemZTZEhxNy03ZklPZ0FJcGRZZjFUUjR6SXYySHVxVTZWeFFXa1hwNUstbkV4Tkdxc2M5amgza284b0dEZ21fUE9BR2toajQ5NHZyWEVsVW1LZEdHU19BWGNRVV8yekhWVzhvRy1ITG9UVmdiX2VjclkzanBaT0prbzV6QmhFVkhFNTBOaTI?oc=5",
-      "published": "2026-12-16T09:29:30+00:00",
-      "source": "Traders Union",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "Russia resumes crude oil deliveries to Syria even as its overall exports decline - The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSnk1UGU0eTJzV0R0bE44djU3M1B2NC00Y04zVEdFWUhRTkllMTB1NFhJTTNNQVdsaFlYenFhdWllNW0zVDdTVkNJYjc2V3R5V2czWWRGZTA1WDN0M0ZUYV9IQVUyb3h6TkprV0VUdDZNYTF6cF9yYWlYVDBfODlMYXdpTjVFZldMVjV2VHFnY291VUJRZ3h5Sjhuekd3X0VhWDNMUDNFbmZMOGRxSFR6UWZTS1FOT3BzUklKbUlLaF_SAboBQVVfeXFMTWs2WnhpZlZITHNSQThKY1puejdOOThiTHVBYmpMS25WLVFUTjBoQWsxakJYQm56Z1p4cmZ5YllzNEotV0l5Rm5TOUFKaGhVd3hJTHRtZnFUV2tfNXJWTk83STJ5R1lEUEZZamNzeVpfNWp4NkQxUGlnTVB0aWpvMG5Ub2s5YWZNMG9RNnhDZFhKb3dhQnhQWUw2MjV5c09xTFdqLWVuelRFc3VYc0QySGFpZ0RJdFJzMlJn?oc=5",
-      "published": "2026-12-16T09:28:00+00:00",
-      "source": "The New Voice of Ukraine",
+      "title": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis - Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTRXc1ZuRmFMQTZ5TE1vMWlaOGlVdmtNVUJYZkhSczdndXpBYy1SOW5NazNpWG54Q1pLa1otTmIzRmNMR2R2ck5FQnJvM29QaTM4MTNkTng4NTdPU3FqMmNmYUgxU3o1OTZlOVg0Z1BNdUlncWl3YnQyVmxJOENLUXJ5NE9mSHNZXzhET2N0djYxT0otQ1hBYTFYQ3hTanYwdC0yOGphay0zeDRwTWVLdjhsWktaTklYaGtNa1BodmROYnJLb2s1Q2930gHPAUFVX3lxTE5TWkxVSnF2UGlPZ3N6Y1hRUGktOE9sVDFzX0JndHpueXJMNlJ0cmkxTm5KRndhWS1tTkdNQkVIcWgyQkt3eG5MMFNMNEZEVk04VW05LVRlSi1NZnZHN19GVjhfc1kzTWxZU081YTJuNy05dnpvSVFFenU4Wm5Ob1NQeGhtV2QzX24yT3UwZGFBUXBBazNFcFY3VllMdW9aTHV3UjRreHFBOUZGcVVqbXptTHN6cHFnOWVRb2N5UkkxTXRDRXZUdTdLbmxQTWZ6cw?oc=5",
+      "published": "2026-12-16T10:20:00+00:00",
+      "source": "Crude Oil Prices Today | OilPrice.com",
       "category": "Crude Oil",
       "tags": [
         "WTI",
@@ -185,10 +510,20 @@
       ]
     },
     {
-      "title": "India’s crude oil imports drop 16% in November to 5-month low - Investing.com UK",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0tlQ285U1FfTzJ5RWtkM0xOMURrY0drdTlPSzF3VG9JazZDeWFFRmxkNmpwcmRIMzdTbFVKb0h6VjZlLUhmR3phc2lSeEcycTEyVWh2WFo3RkdqREgzVGFVcjVJWUtDZlQtT1RvOGJFRS1qd0xaUmRxWHpzMzdDQnUwWEhfeHA0TXR2Mkx6LUpqLVJ2NmloeEhMMERMTEVxSWdIWUFLSDFOWlVOSHNtS0xzbWNjN3NiQlV3?oc=5",
-      "published": "2026-12-16T08:36:00+00:00",
-      "source": "Investing.com UK",
+      "title": "India's November crude oil imports fall to lowest since August - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtnVk9kQkdKSG1EV2M1X0hLUFZnUjdkdUJjZUV1bHFZQVg4Y2dSUVhvQk5VRUtIaTVtY3B2aEdWWHhwVktEM2NLT2ZfMHdQVUFvelVrcjJOTVIyUXBUMDcxaGNDUHd1NGtWQ2pKM2k3V2NGcFdoY2F2UmZ0TFJybHl3Q0NsU0dJdG1TVkY3b0lWVUNTZHg3ODBWWEV3Rjg2cUpqWFI4LXFCLS1LTUxJUUQ4czhsZVhSa0RENjBTVzBOT081bU5sSVpFdmo?oc=5",
+      "published": "2026-12-16T10:15:34+00:00",
+      "source": "TradingView",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
+      "title": "India's November crude oil imports fall to lowest since August - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5",
+      "published": "2026-12-16T08:33:39+00:00",
+      "source": "Reuters",
       "category": "Crude Oil",
       "tags": [
         "WTI"
@@ -199,26 +534,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjhIWFBkVXRDZzl3clZkUGI0SExQWmNGOXIyQWRNbDd1MHBTZ3BmdFQxV2FhTGh0X2tOdEtlM1E4XzVhY1ZVLVVLVGNpNk82TjNjVUVJMzk0QV93cWNkaHZ6VDdlZTFjTHgzbTJobkxxT1k4a3ZJaktJd1BiS3VRRF80VkVEdWU1VlhfTFlldkhZUENub0dkTE85UkZUSnBjU0VGazZvNm9wVzhTNWfSAbMBQVVfeXFMTkcwQVM3WnlpSUV5R1c0NGszTThMb0JTNElsd0hPcDRLSmFKenE2eTRCRFFGQXJlbHF4YThhYkFLOXdRaFRpZ3ZDZUVpZDZZLW02ZzZCemhGSXlUejJtcVdhakZ3Skx4cFZPaFN3TDhSOGhlOWxyb2REVXQ1UmgtV2k0dzFhNnhybkMwTXV4ZmJ4azNLNVNEVlRNX29QM1dqUkg5WnlzY0E3M0JEa0I3QmU3VmM?oc=5",
       "published": "2026-12-16T07:30:00+00:00",
       "source": "Crude Oil Prices Today | OilPrice.com",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "COSCO Shipping Names World's First Methanol Dual-Fuel Aframax Crude Oil Tanker - Ship & Bunker",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOWdqc05IUWxSM1p1Zlo2dmRLdGtKZFF1dDhxVWpleHlKaDBaekRUNlVSWkJxZDEtcHV3YmlQMVZzMmd4WFZRS20teGYxaG9wSV9EcWNxNkxPMnptYkl6SWZkTmhmd19EX2l2Zms2UEktdHdkWHlnTmVoclVMS3RMLTAxQ0J6M1BjcHEzS3pIWkpZQ3daVzFLZHhVcmhYc0pabWhudmVoR20yVnlrMDl6NU41X00yeF80bjRRczJ3?oc=5",
-      "published": "2026-12-16T07:11:04+00:00",
-      "source": "Ship & Bunker",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "Crude Oil Futures Rise Marginally Tracking Global Trends - Rediff MoneyWiz",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXJJOGh0c0lYclNjcUd3NnhBVTdrMEZGaGhzR011YmdWUzNKa2w4VFg0SzBNalE0b0EzYm1rcHc0cS10M2FvbkRlSUEwbi1tdkVielhPOHhrdGF4V1lxb1NUOFBjX1Nmd20wXy1QUmM4dkFnWE5sYkZDVTlQRnUtTHVzOXdGRkJzRXMyT2RmR3ltSzZ2VVpPTVJGeENra3hCTEQxYTRiMnlEcFVO0gGyAUFVX3lxTFBEWld1SW9mLWx1QnJrclNTTzhjbzZQaEU1ZzJGR3UzWW0tMVZIQVVqczlPZmpYZ0tuY3JxXzBaMlpXS2ZLLUdveTF3WTcwcDY0MVBvYlBKM2h6QVJPUDc3NUI5Y1ZfanpfTW5la2JGakNXaUtOaURFN2VJV2Y1NEhRdlJTV1didUk4Ty0ya3VKVUQ5QlByNTVOU3kyLVk5RHlKcW04WEhEUVZXaU1zS1BoVEE?oc=5",
-      "published": "2026-12-16T06:54:30+00:00",
-      "source": "Rediff MoneyWiz",
       "category": "Crude Oil",
       "tags": [
         "WTI"
@@ -267,31 +582,10 @@
       ]
     },
     {
-      "title": "Oil Prices Recover After Surprise U.S. Crude Inventory Draw - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSjJvc0l2cUxLS0RHalpHbm9RVm5BbThQSDBlZUtVbGd1N2tEMWNFUWg1UTJEZnJsbV9CeVFWNVJnNll4aEZvYXNyNkM2Ri1Yd29WcHhfSndEOUNWcG1RS1gxbE1CckkxVFZOTFkzbHZpdXdNV0xybmJKZzdSQjVBZVBVbTV3a2pfX29FYzZJZXczMmY4R210Rm5RWVJlZ1RmTl9vd0dTcUMwLS1jWVl3dkxNONIBuAFBVV95cUxQRGRUWUl5ekJISkxRU0xHZVl0TkJPa1ByUkd0Ukc2UXZPUUFJZlFldU11YmRtUm45QUNqV18wSUUwLUZXdnN3ekpGRXAyNnVNX1ZBUFRJMW1zVGNGX1hQdVN5ZUhhNXRjZE9QOTd6U2VYNkJsQWI1Y0FkZHhOS1B3RWVTMW03bk40akhSa1hNOWVjX3NjdlpOVWV2ejR5MTVwdjlQUEtJR1hfR1NMVTVfT0JCcE5yN2VW?oc=5",
-      "published": "2026-12-16T05:45:00+00:00",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI",
-        "EIA"
-      ]
-    },
-    {
       "title": "Oil prices drop to four-month low as Brent falls to $83.17 - UkrMedia News",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4Z04taDZWRUlfQVBLLVg0ZDU5VWlFS2EySzRZUTZ1ZzMtdzVYM0ZFOXQxRzRIcTYxY1NmNjlDSGJFX2lHVDMzWTV2elhqM1pWUkswWjBtSjdHTE44NW1PdEViR0VzUDg5N0xVMmxuMFZueDBGcWc?oc=5",
       "published": "2026-12-16T05:28:58+00:00",
       "source": "UkrMedia News",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "Brent Crude Oil Price Steadies Near $83 as West Asia Supplies Recover Despite Tanker Attacks - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc1RxVnJfMFpEZUlXXy1RS0tEaWFjclgxSXE4XzdBVXdISTFjYTJodl96Z1VkWVZWdTVwVjZHb0dYa1AxNlUxRjFXbGNoWF84TGI5OHJXMDNhcUQ4Sm5GLXdkd3NDTlVaSWFLeGZmdFhfV1VQd2xiZEt6X0xGMzNNTXc5WjYzV19rWlBNbDZWZkwzMXFFX3RTQ2NIeHFGS2ZvN1JHTGZ5TThfSXh5VTZZaS1hQVFWZWhHSXlRVkdSakdqT1piZDQxQkVWNkpYZWs?oc=5",
-      "published": "2026-12-16T05:08:27+00:00",
-      "source": "Kotak Neo",
       "category": "Crude Oil",
       "tags": [
         "WTI"
@@ -306,16 +600,6 @@
       "tags": [
         "WTI",
         "Supply"
-      ]
-    },
-    {
-      "title": "NUPENG President Hails Tinubu Over Nigeria’s Rising OPEC Oil Output - THISDAYLIVE",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMzBxNHdQakNaaDFlSDNSTG15NGdtWXR1bUczRDdLMVFfVG5iaTJ0aDlSc013bzhYM0VOVWZoTWdSd3phNmE3a01DeUV0c0RWbWVQZUU1alFFSndTUWNWNkNMY2xacFBGdFFVMUJQODR1QVg2c1RVd21neW5YX21QSDJuOWdOLU40VU45UE9lRmZGeW5WUE9CS2U3UXB3TkRhN0FqY3FmeFdHZw?oc=5",
-      "published": "2026-12-16T03:44:04+00:00",
-      "source": "THISDAYLIVE",
-      "category": "Crude Oil",
-      "tags": [
-        "OPEC"
       ]
     },
     {
@@ -362,26 +646,6 @@
       ]
     },
     {
-      "title": "JAPAN NOV IMPORT Y/Y RISE LED BY CRUDE OIL, LIQUEFIED NATURAL GAS, COMPUTER CHIPS - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTnhfeHZpUHRWYk9zOThtMXJPU3p0SFpsSHBqbVp0cTRTM2o2b0ZvOVVCYlJtakNiWVd3U09Xdkp4Rjh1NUhfYlFsXzBuR2hRaUV0RzNVZUhmMU1uY2tkZmJxcWoxYUgyaUVmMm10dU5DVjUwMlhubWlzRVhacGlaeGt0UVA1emp3bG1zOFNNUktTOTdtOFljd0l4cWlkQnQ2N3o0a0JDZGdBMV9WX2JMWFViclVfNFVVdkc0OV9iSHRYdm9XaVdXT09BN204ajc2cVlkSg?oc=5",
-      "published": "2026-12-16T00:05:00+00:00",
-      "source": "TradingView",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "Retail Investors Sell Net ₩45.3 Billion of Crude Oil Inverse ETNs as Forecasts Point to $50 Oil - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1S2ctS2VoQUlVY0JCVXplcXFwV1d0cTNPR1k2TzVhSFdRWlAxT2p6VXhwOWl2Q0RrTmxvZE9pcjRvYmlWZUJncmtLLW5uVVVaOWlTT0p0SFpRMjdiTzBBMGhNc3NIbW9DY0RuSVVWandHVFZUNFE?oc=5",
-      "published": "2026-12-15T23:35:00+00:00",
-      "source": "BigGo Finance",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
       "title": "US Crude Oil Inventories Drop Despite Expected Build - Crude Oil Prices Today | OilPrice.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTNZa19sZ3pDTGo1ZUQ1cjdlQXE4T2Y3TWVPTFQySTI4UENWUlBoOFZvS2lBM0FIR0ZuSjg3aTJOdVhwdkpjb1F2VEUteHVOMy1tb3puVjJYemJBZXlJYVdKb3ctYUxkWmpqVVFQZENKdXNSVVJrUWViWVVSbFJDcUlUYWV0bklwVUtiX2xOQWNPNEF6MnNLSWljdGtWZEZkbmE0NUotZWVRWGs10gGyAUFVX3lxTE9ubHpnOU5sMDNrcG16SUFJZDRGRS1EWEhrV3JxTDh4V3VZaG5xek8ybFctZFE0Qlp1T1NVMFBGeUQ5amdnM2NRdlVPNUdWZWVJdkZVVlFzcnhxbDBYbTFVQWZVVW05R0NXdXpIRnZZVFpqaENuNzFSeDNZR2pEVF81bVoyamFqN2gzSGVtYnBIVVdlTGtMX0lsM3lrejRaaWZ5VkI1YmM2RFpJQ2RvRmlHaGc?oc=5",
       "published": "2026-12-15T21:58:31+00:00",
@@ -413,16 +677,6 @@
       ]
     },
     {
-      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
-      "published": "2026-12-15T20:27:43+00:00",
-      "source": "Reuters",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
       "title": "Brent and WTI oil prices fell to a four-month low - Oninvest",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzYxTkNUX1dJLU51TUMwNVdBQnpFcXFTWDJINEJxZHNwdThHd29WT3Z4NmdXNVN5SkdOVXhYWEpiMGZNNkFTbmNxV0tBOHBTZ01rd0s1TXFGaTVSZk95N3NLNjNKY2p5eWY1SnE2X1B5eWVrdS1tUWNIUV9CRTlUSmFTNFQ4NGMw?oc=5",
       "published": "2026-12-15T20:01:03+00:00",
@@ -445,14 +699,13 @@
       ]
     },
     {
-      "title": "Oil Price Forecast — WTI ($77.22) $81.60 and Brent ($84.17) $89 Upside Targets on Saudi Output Cuts - TradingNEWS",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVhqMnNRLW1LNXNDVFMySGQxNk5mc3JaRlY2Zm0yVTJhVjRYQVpkaDEtbHpjc0tpYlVRT2pWS1NfSm1TeGtsY2k1NHhheU1uS19saEFkcHRaT2drcTNWM3JiaDlIbVZwN2RwRnR2OEdqQkNWdUJKeG9YYjlHZ3BleDJWU2JDUlRHVUJrd2pEcHdqbWNBeTc1VWF6RjVuNjEwZFN1X19mcGJSQk5vVlpmSlFfbng?oc=5",
-      "published": "2026-12-15T17:44:52+00:00",
-      "source": "TradingNEWS",
+      "title": "Crude oil forecast: WTI threatens trend break amid 2027 surplus fears | Technical Tuesday - Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTlzdVRZM2dLdEp0LWFBX21BUk1tRTlpVzFpYWNBaWNGbE0yYXJVSDRTWTJPMTZJS3VrTWp2RlplWWdScUw5ZG1zQ0l2Zmh3b1hoQ3JaUjdEQTRzVG5BNHo1X3JzSWszaUEwalpMOHFhMHZjY3A3QTJiX2Q2eGs5QTdGbUduSUtYdmJGbVZIVzVfYUtqMkJZTVRlQm0xUk0yWmVFeERyX3FaYlI2MktZZTVkaEdFU2cxLTNLSjF5MVNkNXZOMmxZZUR1OG1nQQ?oc=5",
+      "published": "2026-12-15T18:00:04+00:00",
+      "source": "Forex.com",
       "category": "Crude Oil",
       "tags": [
-        "WTI",
-        "Supply"
+        "WTI"
       ]
     },
     {
@@ -463,16 +716,6 @@
       "category": "Crude Oil",
       "tags": [
         "WTI"
-      ]
-    },
-    {
-      "title": "Opec-Plus: Output Eases in November But Poised for Strong Q4 - Energy Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aUFpnNFNaUlJSelFaOHBWTUFWMk5Da3JaWUVod0VUVTNaMmg3VFBKSmJSOG5GWDBDX0tHSFdtSkxZNWFuNnh6RDJVWU5sNlUtaUJKM05oLXZfZzNCSXZuZEhmNlNKMW9ob1pyXzh4bXRqQQ?oc=5",
-      "published": "2026-12-15T16:25:57+00:00",
-      "source": "Energy Intelligence",
-      "category": "Crude Oil",
-      "tags": [
-        "OPEC"
       ]
     },
     {
@@ -538,16 +781,6 @@
       ]
     },
     {
-      "title": "How Long It Takes Crude Oil To Get From North Dakota To The Gulf - WorldAtlas",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHYyb2puZGMyNU10SmZ5NlJkTzdiTVhhWnZTenV0NXBZQ1Zfb3lGVFRxeFdtV1ZKalpSZmM0UVBNblh3ODlHYWQ0c3ZXa3dWdHdaLU5QMTVhcGtQQkprMVFjNFo0Yl9Ya1lrUHVRUk43STV2TU44VXpyV0w3UHRyTEV6clhxcVdmTFFPMV9QWU1UMkRTMHpJUnZ0WUZrclRXMWYzNERB?oc=5",
-      "published": "2026-12-15T13:15:00+00:00",
-      "source": "WorldAtlas",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
       "title": "November Sees Biggest Ever Monthly Oil Price Drop",
       "url": "https://www.rigzone.com/news/november_sees_biggest_ever_monthly_oil_price_drop-15-dec-2026-185315-article/?rss=true",
       "published": "2026-12-15T13:08:49+00:00",
@@ -578,17 +811,6 @@
       ]
     },
     {
-      "title": "Brent Crude Oil Falls to $85 as War Risk Fades and Supply Returns - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1dwTWVhcWxkTWVQcEI0d1N4TFVXM1NXVF9salBOSVQ1dWJjTnAzY0owWUtvYndvM2paOFk5dGtEbTZoZzc2WjhSWmZ2eVpFa2k5Ql9LV2pfcy1TWDZiMlJ4RzYwc2lmY3J5RWFsMW92U1N5TWlrNmpxU2hJTFNhdkxSUHBFTTFUaEE1Wm1uaVdwcEVSeVlhZzF1bmlZdW5saXoxWHJwQ0xiZXVoQkw4YjVOSnNMUQ?oc=5",
-      "published": "2026-12-15T10:36:35+00:00",
-      "source": "FXEmpire",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI",
-        "Supply"
-      ]
-    },
-    {
       "title": "Brent and WTI Retreat as 2027 Oil Surplus Forecasts Limit Impact of Saudi Output Cuts - Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDl1eGdKNEowNWtVYzJWQUdlNktpUEQxWU5KVVdPVzlpRHBtcnBSdFo2SXgzSXliYXVEUzVJZWFLSkNOOTFOZXZ6QWtfTnRfRlVKU21FVHU1UUNFY2hOTDNmV0d0ZkluMHF6cHRNNDQ5X3NSbzdUXzdTVmRFWlJWYg?oc=5",
       "published": "2026-12-15T10:10:23+00:00",
@@ -611,16 +833,6 @@
       ]
     },
     {
-      "title": "Qatar LNG Tanker Damaged after Hormuz Strike",
-      "url": "https://www.rigzone.com/news/wire/qatar_lng_tanker_damaged_after_hormuz_strike-15-dec-2026-185312-article/?rss=true",
-      "published": "2026-12-15T09:28:40+00:00",
-      "source": "Rigzone",
-      "category": "Crude Oil",
-      "tags": [
-        "Supply"
-      ]
-    },
-    {
       "title": "OPEC Oil Climbs As Saudi Arabia, Iraq, Kuwait Boost Output - MarketForces Africa",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0pvcW9OYzFibHF5VG4xa3hGUnFlNjJsTkZiMHk2cGZlMmJPQzU0UUVPQ3lfamVOQlJhMEUxZU5CUUhBVXVsR0FjRWNPUjlXZ0NFOGIxZDRnZFVmTmIzWHAtbUM3R2ptMVlzY0x6d1lfcHhpc095NThManFNMXEzX25yU1hKUGJuQkpZ?oc=5",
       "published": "2026-12-15T08:20:43+00:00",
@@ -632,16 +844,6 @@
       ]
     },
     {
-      "title": "OPEC keeps 2027 oil demand growth forecast steady - https://www.engine.online/",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlFpczQyVzdwQ2xTb3laZkFsRHViRldDeGF1ZmgtQnlBenBFVmFiX3FvV3UxWjRyS3h5M0pvbkJkV2dvSVFoT05SNVB0RTcyN3J1QUgyeXNUWHk0Q1BUajR4ZzNwSmotMmhwaXJhUUVxTEJXWk01eFpuMW1NR1daRXNsSTJJU3poNjQzaHRn?oc=5",
-      "published": "2026-12-15T07:18:02+00:00",
-      "source": "https://www.engine.online/",
-      "category": "Crude Oil",
-      "tags": [
-        "OPEC"
-      ]
-    },
-    {
       "title": "Oil Price Forecast: Oversupply Fears Outweigh Saudi Output Cuts - FXEmpire",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeXFxQ184SzVOTmRyVi01M2dpUnUxbjRLb0t4QjB2Q1h1bHpGdXYtVHUtS3RMU3o5UUdSN2JEMXpqNDBRS0VSZGNmTjl0THczb2JzZ2JrcTdzZEd6RnFJdWoyZmlZVXRJSXZ6RlRNMC1TVXVZbWJWODlkNzNvMEs3emJtc3V6X2JxdnE5QXVva3lOUzgwX3UzakZCNllQelpaT29PZVJ5OFNPZW1vSXE0ekVjVQ?oc=5",
       "published": "2026-12-15T06:54:03+00:00",
@@ -649,27 +851,6 @@
       "category": "Crude Oil",
       "tags": [
         "WTI",
-        "Supply"
-      ]
-    },
-    {
-      "title": "China’s crude oil storage surged in November, but may ease: Russell - BOE Report",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMU5fRFdpNENVYkVDZmEyTEZFLTJ3ZFBhZVB2c3pUMGJVY2x0aEI0UGJXVUpTQlBlQjVCdzVpQ2NZb2tfUzkybXpZU3RkY0k0djU0YnhiWnk1anFMbG1NdWgwUmZXSTZNdzRXTG9CTVJUZW5PZ2NZQlJmRWk1bm1TbGtjUXczQkJRV2VVNzM1c2dqTHZwMkx5eEZQMWxCTEXSAaQBQVVfeXFMUGp3V2RNZFI1a3RDTWFZYm5acVNrbWJKZVNKelNpdkxkV2dOZ2M0WVZUMDZVR1lFTFVPSjZtc2c4UWRyZnhHQlRxclh6cFVhTkVFbEVmT213UzNLMlNxbjA0M3ZLSFNibnBZQ1JYbGw0aTlodDZTM1VkWDJudGlWeXBzU0lwc0pDNC01eE8wWU95ZkY2dUwzWEN3UHVzZW8wTXRaOEo?oc=5",
-      "published": "2026-12-15T06:42:18+00:00",
-      "source": "BOE Report",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "OPEC head disagrees with IEA on 2027 oil supply - Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYnl6c3pMTXhKQ1JxRUJDR3ZMQ2lQajJIczJkaldYUDE0bzdnNDZzSEVqUklyb3VfbS1NbnAtYUxvV2hZcGtJcjRfbS1ZZFVvdnVuc05lUFVHY1pSSzd6YkdTX182bUhPR2pFZFhiOTZwTWF4d0pBWDQxUTRfRlZUckoxQkZTeERlRDd5X1lzZFlIUTk4dTBz?oc=5",
-      "published": "2026-12-15T06:37:00+00:00",
-      "source": "Breakingthenews.net",
-      "category": "Crude Oil",
-      "tags": [
-        "OPEC",
         "Supply"
       ]
     },
@@ -692,17 +873,6 @@
       "category": "Crude Oil",
       "tags": [
         "WTI",
-        "Supply"
-      ]
-    },
-    {
-      "title": "Global oil market highlights in November 2026 as reported by OPEC (Report) - IranOilGas",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYXFiT0k3VDV4dTFQeFlVOXdYcmV0amFKOUtxVG5jVk1WdG5GZEhVWEhWd180Wjlhcy1zeTVDN1RPT1VjYnZBeHluNHJnV3NRUXJRY2hFRzhuRzJQT2V6SVIzZkc3Vnc1dHZQQ1M4TzdqUXZHOE12ZG92Q1BIMEdnUThVMm5ySGUyS0FzdU1KUmM0WGZkeG5OV0JUa0p6M0lRNThmZUZleEttQkxNbDlJa3RLSmlwcjhQb2pLNkR0RVpGay1BUmgxT2RkTjU1clk?oc=5",
-      "published": "2026-12-15T05:26:20+00:00",
-      "source": "IranOilGas",
-      "category": "Crude Oil",
-      "tags": [
-        "OPEC",
         "Supply"
       ]
     },
@@ -739,26 +909,6 @@
       ]
     },
     {
-      "title": "WTI Holds Steady Above $76.50 as Oil Surplus Forecasts and Middle East Tensions Shape Trading - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdGZOUjd6MkZLWl9ZU243S1hhTmxsUHpJODFsRGtGUDN6MnBWQUJIbmtFc0hpQVBBM3lZa3JDQ0V4Uk03RGFmQnFpeXlxRXV1YkJ3MUtjclh5cFdocENveHJWQnVDS0NLZ1hBeUtqb3hFbUlvUW9Qa3U4RkkzajFtVjZQbFJYTUhFLWN5NzZ5dExDYjRWamhMYWowSmMweFVySmwxWnBOUExtUG5STlBZWXdQekxuNFNlTEpLMWxrSVdRZ1lmUldORWgwQ25SR0Vpdlh2N0hXLXFkMjE4TFhFa3NmWnNTU21QQ29KUA?oc=5",
-      "published": "2026-12-15T01:16:39+00:00",
-      "source": "www.tmgm.com",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "China's Oil Demand Has Peaked, but Its Crude Imports Haven't - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWk4aWJJSm03MlRVVUQ0NjhkelNuV1pHM2xiTzNMQ1RkRG1mVnJLd0tJMzNkTkRhRlNiS0thRC1ab0h0UzJGSkhkeVZvd2V0MGtyN0VCQ0tHbkd1R3dsWXBvSXFSYUx5aEJlQUl5VHFxWTdnOEN6XzVnQTI3Q2tMYkMtUWwwSzZUVUZRWXozdEZvMUE4MW96UzdOOWhkYU1ieFHSAacBQVVfeXFMTWF5OEVXUjI3MkpyNWJObzNfRWZieGpxQVV3c2dJTFp4WFVlMHdBQkhLY2VPaVo4c2oya04xeU9rWDVTSGJMMlFiZ2JfMi03ci03M3BHY3hheHA5NjhUbWJrWTNxQ1d3R0JzZ2RLanJfeXB5dDhUQXNxVG9TTlY1TWZyeEdUOFJEYWh5YnBvTU82VEdPWERFWmtxc1hRZl9CSkd4VGl3a0E?oc=5",
-      "published": "2026-12-15T01:00:00+00:00",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
       "title": "WTI flatlines above $76.50 as traders weigh Middle East tensions, forecasts of oil surplus - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMTRtNjlISnp5dGZrbEZ4cm44YjJfWjNTZ2VETDBMb1JBTkFiWFRyZ1plb0hWTUNwQ0VEdUk4MmItY3BDTnJpWnROQWN1LXNUNDRsM3V6ckhHaFRQb1FxV21rX1J3RENuaXd5bWdRMUtKUHRTUExaN2JsRkVHZmdSaHpZNTNYVUFZTTlJSWZ1LXZtNGRMTzhKTFhRTm9lcW9YbE0yYVdQU2RwWjlyd0NGc1NBSmppVUpuSGhUVGIwcnlJZVRiNVNZQ2x3?oc=5",
       "published": "2026-12-15T00:36:45+00:00",
@@ -789,27 +939,6 @@
       ]
     },
     {
-      "title": "China Shale Oil Production to Top 10MM Tons 'Soon', CCTV Says",
-      "url": "https://www.rigzone.com/news/wire/china_shale_oil_production_to_top_10mm_tons_soon_cctv_says-14-dec-2026-185306-article/?rss=true",
-      "published": "2026-12-14T20:00:00+00:00",
-      "source": "Rigzone",
-      "category": "Crude Oil",
-      "tags": [
-        "Supply"
-      ]
-    },
-    {
-      "title": "Crude Oil Advances As Geopolitical Risk Premium Returns Amid Possible U.S.-Iran Re-escalation - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVgyd3gzSkVobVlPT1pfTXRLWEFzOW5nbDk3dlVMdXJPWEgxdGg4ZEZrWWE1ZE16S2FPWTRhUlp4eWZpdlJVUUptRlN0QjVlb3U3Z2FFNmEtbF9TSHVtRVI3Ym50aXhTOGVOemZ1cHI0MVZsMkhONDJJdmk5Ymt0OEJoUXZmNXpYbUpYeDRBdk1TQWstYWVuWnVjYmNHUldiMDBwTUlKYmZsS2VJZ0ZCYmlFQ3FQaHRmZ1FrTQ?oc=5",
-      "published": "2026-12-14T19:37:00+00:00",
-      "source": "Nasdaq",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI",
-        "Supply"
-      ]
-    },
-    {
       "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5",
       "published": "2026-12-14T19:18:47+00:00",
@@ -828,16 +957,6 @@
       "category": "Crude Oil",
       "tags": [
         "Supply"
-      ]
-    },
-    {
-      "title": "Iraq reaches ‘maximum’ oil export capacity amid ongoing OPEC talks to increase quota: Minister - The New Region",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WTW5Jc1dhbHI0b2VKWktqejNpNFNuVW9tSjU0R1J5RXlRQVJMMHhSSVZVNkM2OVFoei1lemdjaGdsdFRSVGUwYkFfOA?oc=5",
-      "published": "2026-12-14T16:43:34+00:00",
-      "source": "The New Region",
-      "category": "Crude Oil",
-      "tags": [
-        "OPEC"
       ]
     },
     {
@@ -913,16 +1032,6 @@
       ]
     },
     {
-      "title": "Chika Mbonu: Nigeria Hits Seventh Straight Month Above OPEC Oil Quota - Arise News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFNaUzR6WXY1MUQtTTlsdEMzQTVOY3lLQU5FV0dSc2xuUkk1ZVhJWXRnakJnVV9MR09EdjA0VzVWV0VmdzNxRXRsakp5Vks5RFlGcDJMOXVicGcxdHFnbVhCeGVzSVhzdURYaEFpX3NZaTlPOVJvNXo4aTdNRW1lbVdfRktRMUV1a0hsdkZkMm01WGg0?oc=5",
-      "published": "2026-12-14T11:49:12+00:00",
-      "source": "Arise News",
-      "category": "Crude Oil",
-      "tags": [
-        "OPEC"
-      ]
-    },
-    {
       "title": "Oil Rebounds on Hormuz Supply Fears With OPEC Report Due as Markets Eye Fed’s Musalem Speech and Bill Auctions - TipRanks",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFRoWjkxRW52SjZqVVN6TjcyYVRmSks5TXIzSklNSzdoLUlKWHdjdFk1aEpNVXA4TlZaaHl1LVRTTlE5eFRGVFJFcHdoMm9aaEl3Tjc5VHZ6RkxWZElKXzJ4cEY5Nk16SWs4OGpSTXpsVXNtYmdnMjdSLVd4TzFHZU1SOU02XzRVVE5aUFJDcE5VQVlXaThEWFdYaG9mNkkxaC1jSFRTMl9OeUVrTkROeUFVeFNQUmwwS2J4WC1ZNUZxTDJQRmJHUkh4Qkc?oc=5",
       "published": "2026-12-14T11:20:53+00:00",
@@ -955,27 +1064,6 @@
       ]
     },
     {
-      "title": "Dollar Strength and Weak Stocks Weigh on Crude Oil Prices - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGhTeVJ4LW9fVTktRkxMYWZiVVpTWmpJSmhnRGdMVXBFNjZDMEF3eVJhMTVDUlB3RkMtVDJmcEthTldtSmc4WVZ0cmVfbDB5YmdxT0Y4dFFZWjFkMkdDcGE5VXpRUWdIZ0FNUk5ad1ROeEZVUERBeWl4NVdpV1JYRXBoMzVkY1hYOXVTV0lickFBYVJYZ1RzdUxfTWM1dWtVSENOM25kcXJueWNwUm9PQTFQWFFzdw?oc=5",
-      "published": "2026-12-10T16:30:21+00:00",
-      "source": "TradingView",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – WTI Oil Retreats As Domestic Production Jumps - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXdHOGRwNVZDTFE1MkZEWDU0cF93eTlNeno0RUxZTGtYeGtjb0gwMjk4T0hDSmNmSDEyMDRYeHRzTGJDVEx4SzZNcmp4bVRwOVVvMEFRLVFNaFk2ZUEzdVh1Wlp0WTRoNkJXS3R6dVV6c0NPNGRVOF9nZFhIZ3NBY05UUmx4aEtNbzZhZU53RTNUOURfTW45T3FBTGlVS1B0M180U3huQlJCRFRzVmZ2MDhpX2ZnVWc2UGJqdG9RdXR2NHVRNTRJQldpN1M1c3QtT0E?oc=5",
-      "published": "2026-12-10T02:54:00+00:00",
-      "source": "FXEmpire",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI",
-        "Supply"
-      ]
-    },
-    {
       "title": "Crude Oil Prices Erase Early Gains on a Bearish EIA Inventory Report - TradingView",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUlVEbWRIYVMtemM4Rm00NHJGUTI1b3g4aTVWdW5QZy13TmFoOExJOHlkdFNteDRqUldpbFY0N3k3QjJST29XY0kwSmdaYUF0Vmx3bUc4dWMtSEpXekRTU3p1RkJ1VzNtMWs4U01zUkVmSkpqd19oVEJzUUVFSzBhWEp2YzR4eHpPREtzRGtnRWtUN1pmYjJEQUY1ODRrbUROZzM0X042MGFadmpSclNlakpuR2VJSkFVTzNnbVpDTXFFclpIZVhfUVVqc3FiWlNFMlM4emNZSGR5dE1pZlE?oc=5",
       "published": "2026-12-09T20:22:12+00:00",
@@ -999,7 +1087,7 @@
     {
       "title": "OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbzNhNTdiQzNOV2Zja1dDUE9IVTRMdG9XUXZ3blhTOVozMzdsMm1CcjQwd2N2dEwtNmhkZkloMXcyNXJXUXZRT3dsTlhOOVJNai16U2Z0M3lobk93SXRkdy1YVS1kLWpHM05ZWS1xaWNyMlRpVGpfQnpFcGlHRDBIM3U3dkRNRlhpbjdvbFBHQ3h4VUNiVFpzOGc4anZhQ0Y2NVRfSm9OYWpaNWktZzM2MC13?oc=5",
-      "published": "2026-12-07T17:06:21+00:00",
+      "published": "2026-12-07T08:00:00+00:00",
       "source": "Bloomberg.com",
       "category": "Crude Oil",
       "tags": [
@@ -1018,10 +1106,10 @@
       ]
     },
     {
-      "title": "WTI climbs to two-week high as Middle East Oil supply risks resurface - tmgm.com",
+      "title": "WTI climbs to two-week high as Middle East Oil supply risks resurface - www.tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPenlNVFIweXRKcHM0ZFlRTG5VWllVUXljUUNGWS1xbXVUTS1PZXJVMEFoOV8wa1dnMEFWaUR1MVpRM1Vkc3hsNkczSktpSlF2WmxGMDRJSURaV3NPODVXZlhxdGNNYUxvZ0ptbEZNTThhaUdKYjlMUk9GZDhxRHJjZjh6b2otVFlLT2ZZdlpoM09SaUdQVDBWWFJxQndrRGR2ZVVLcHVydlF3Z2lHMEJBbS1NbGxDQVc3QWNHMF9jRmFkdnRFbnF0LVpseFlnLTFK?oc=5",
       "published": "2026-12-02T08:00:00+00:00",
-      "source": "tmgm.com",
+      "source": "www.tmgm.com",
       "category": "Crude Oil",
       "tags": [
         "WTI",
@@ -1035,17 +1123,6 @@
       "source": "EIA",
       "category": "Crude Oil",
       "tags": [
-        "Supply"
-      ]
-    },
-    {
-      "title": "WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTJFRE5Yc1QzSXNWb2oydFdhSmZXT3VfYk9mZHhZbmFfNDZmc0FjLVVObm9fcDhMZHJaX3NMZkRic0Fibldtbk9hcl8weHA0WGNEMDRwOGRRSnhYM0RFbHY1MkFXbkVNcjhsT0s3cG5yYThpUlZvVFdocmVtZTdib1RNdlJ0U1hYQllPbXhtVUN4Nmc2SExoeXZLWDBUUWtuUjZJai1mWUlmYnFyQnhLbXlqbw?oc=5",
-      "published": "2026-12-01T13:03:32+00:00",
-      "source": "FXStreet",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI",
         "Supply"
       ]
     },
@@ -1067,28 +1144,6 @@
       "category": "Crude Oil",
       "tags": [
         "WTI"
-      ]
-    },
-    {
-      "title": "US Crude Oil Inventories Dip As Product Inventories Increase - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUV83ZlhjRU5kOHVrV3UzZ05RVFh2MmZGUFpORE1xZ2pRMHhxNUd5cENYTkJ1cnNiYjY3WmVza3RFN0NXTXRZSmppMEFvNXYzRU1uazV2Q1VVOTM2LTVkVWd1TlVmTHNPUzJ6Q18tX1dBS1FadlBoUXVGQm5zSWJaZEZFZ2l1WER4V1RMbFY3aTc3R21KbHZYOTRITmh5WFVXbGVpRmpHLUg0SU5lUFF5QkVIc055dVnSAbwBQVVfeXFMTWh5RmxPWXUwR1N1ZTNmS2RIYUhaMmo5b29QQW12RTUzUGRnMWREc0s0eWFnODRSRGw5S3pqRVF6S0RZUFFVbG1OTEhwZ0plbmc3MklNbmxkYW9lampjcnF2aGFKUWs1eWpUbmNMZ25HZGdSUWE5LWdxMEhaZEVCbmM2UldROU9pV0Z3Unk5dlZESG8wekhFWEt5NVQ5c19pRnlxM2E4aV9XWjN1U25oN3huZm0yenRkS1o3azQ?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI",
-        "EIA"
-      ]
-    },
-    {
-      "title": "Iraq Asks Oil Majors For More Despite OPEC Fight - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbEdqN2I0YXJISXl6anVXQ29JTU9DQzVnT0pocktMUkFOcU9RSHRkbWdRSFpNTXhQWXpOTzRKdmFlWTdlSFZyaHhaV3RMXzBDbEYycnZ5aWlLdGhZb3FrWFJVLUVyWGktMXFtb3pXbnRDX1piR0t3Z0x0Tm1SWnh6TXV3RFozWERUX0RuLWJaLVRldFlobVRZVmVCS3lVOUdjcUFOMTlnQdIBrAFBVV95cUxPbklXRlgwbVhIQkMtcHBlNDdkT1FUbDZNaGs4ZlhhaUllS2daYmFENnNKQ1RRWmdFNU1Dc05LNkFqREJ1ZVcyNWxPNGh3d1Y1cV8tZlotS1l0RjVEM00wOVVaMEF6R1c0WnBlT0ZfQzF4S2k1OFV2c2Y4Q19oaFI0bDloaE9qN3piNEZiT3BYNFpfRnhnX2FldXlMcmdWX2FtTVRWaUVLTGo1OHN1?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI",
-        "OPEC"
       ]
     },
     {
@@ -1134,17 +1189,6 @@
       ]
     },
     {
-      "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
-      "published": "2026-11-30T08:00:00+00:00",
-      "source": "Reuters",
-      "category": "Crude Oil",
-      "tags": [
-        "OPEC",
-        "Supply"
-      ]
-    },
-    {
       "title": "U.S. crude oil posts biggest monthly loss since March 2020 - CNBC",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed0lSVFh4Q21ZQ2xQVW5KWkdYcGVPaFNCSkdySWRHZk04SGNJY1V2VFhOMjh3LXVZREJmQjNZRVh4ZnZDd0w1OEpnUVkwUnNMaG8yS082THpWSjZEcm00Mk5WU3lDaUV0YUxhVlVZZVZHY0Q4aWk0M3d0Y9IBgAFBVV95cUxNYnFuOUJRYmQ0SWYyc0NydlN6S0NsUGt1ZmVoNUdOc2FtQzRzSWFfYjM1SDc2cTk2U2tFUC0yYi1HTm5IUnB3YWoyUDlzdGNfVGZnWGJIRXRUUW9RM1hJdkxza3M4bEdESnlGdzM5eS01anJRVWdqMWROZTdIUU9TZA?oc=5",
       "published": "2026-11-30T08:00:00+00:00",
@@ -1176,26 +1220,6 @@
       ]
     },
     {
-      "title": "Iraq in talks with OPEC for higher oil quota, minister says before OPEC+ meeting - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdndaSmMtcnZ2OU41SkZNYnNtNlU5ZnRWTFlOamJLb0x6eHRhRHJuQkNMY1oybHlpOUFkRWdncURJcUc0eGZvM2JNZUc4SGdvZG0yeTJFY0llZWJUeGtMRzQxaHFZNmZ0OS1YWFloelk4eDBVenhkQlotREpzR2F1cFgxbkZaT18zRWtGbHd2aTZENWFDMmhKaU13WnpSQkhIaUZGTDZtMFkwa2ZxUjdpTkRfTXRZMkNUcW1FM3hn?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "source": "Reuters",
-      "category": "Crude Oil",
-      "tags": [
-        "OPEC"
-      ]
-    },
-    {
-      "title": "Crude Prices Retreat on Possible Increase in OPEC Crude Output - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUzFjVm5PbXl4Z0xmU0ZzcmVXTm80SW14dTRjQVJFQjBabWJlWlRMQ0kwdXBDaG5XdkJiUUZxTklRdmJKOVNZcEQ2TW05bnVUMzBCbEFUZ2ZYNXMxY3lBcFpaZEI3QkNjVHdXZnllaFFXRGRya0ZENWJYNFhfTktITF8xY1pSdHJvNklQeTVhanM5UERHN2NRbm4tZUZ0bTBOb2I1Nzlkb29hclNoWlpDenRXTHptOThZWF9vVjV3?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "source": "TradingView",
-      "category": "Crude Oil",
-      "tags": [
-        "OPEC"
-      ]
-    },
-    {
       "title": "WTI Oil trades near $85.00 as Middle East tensions put supply at risk - www.tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc3h2U3NBZGRtR1RYd1dzMG5ZY0R5SUdjeGRvMkoxa1hLT0JrVzhmcGFqUVZRckMwR0tvaU9CbWl6U1NvUWdrS3NCalM5WWp4QWNCTDh3d1ZZUXM0ejNrUTJKU2RRdmhxNl90OFZrRUpRNHB1M2xlY0poNXRRVVZ5TFVnMVFGWmY3aFhCRkx5SG5ZREdvUXNHTVRBZ3RXeHdFRXJId21VcC10cllBWkVWMTA0Q1VpVWJHYWlva1hFdzY0ZE9yTTNoS3VHWUk2aTd6RlNmSzlrT0FvZW8?oc=5",
       "published": "2026-11-27T08:00:00+00:00",
@@ -1204,6 +1228,16 @@
       "tags": [
         "WTI",
         "Supply"
+      ]
+    },
+    {
+      "title": "Crude Prices Erase Early Gains as Iraq Pushes OPEC for Higher Output - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaC1kRlk0WjBoOG5hUmc3TVhrWS1QOUFONEhuN3NOVDEydDBPWmZTX2Q3RF9jSkhSN0xqWWNSci10dG9odUh1NXRaOHZpVzJIU2M3c3NkdUUzTnozc1pjamdiazVsdHg1eUJpUm9RVk9uZXdiTHJVenltZWRtMlJpYk84VDk3MGRtX0VjT0lEaGdQTnRPUVdoWDFhUW5nVWFxTWF6QUJpRkJwY1k5QUc1Znl3MWF2N3kxZ1J5NHpSUldaMkY4Tmc?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "source": "TradingView",
+      "category": "Crude Oil",
+      "tags": [
+        "OPEC"
       ]
     },
     {
@@ -1451,6 +1485,16 @@
       ]
     },
     {
+      "title": "Crude Oil Prices Finish Higher as Global Energy Supplies Remain Tight - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUE96bFJNZEM1UkNqNmpDY3kyY2p5UGU2YTNNU2UxM2hHbFMyOUI4NG83RUt0d3dSTEV3T1dLaGljV2E1Z1RfOV9vQi04V2VMTzZVWGo0andvbXowZUNRel9kV3NSOXJTemZwcV9DS1hmV0dhYWloOG1sa3lqTjNfamJmRXFJc1MxYWJGRzIwX1NZNVpfU3I1dmxhMzhHR2l0UG91d0pJOGV2aWdBc0kwMy1tdVE3bFJTTDdNSlRsalU1VGNCYzM0?oc=5",
+      "published": "2026-11-06T08:00:00+00:00",
+      "source": "TradingView",
+      "category": "Crude Oil",
+      "tags": [
+        "WTI"
+      ]
+    },
+    {
       "title": "Refineries have shifted production away from gasoline to middle distillates",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68424",
       "published": "2026-11-05T14:00:00+00:00",
@@ -1519,48 +1563,6 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQjVQZU95UlFqM3RTLWUxM2lFUC1GZnV3Tkw5eTlzM3RMRU5FMS1TUTNvQzlqTVc0UzFndU5OS0FRUTlwYXpjOXBpVVZsc1dhOXVLaExrYzZ4SVlZMnRtV0NiLW1hNDFNbDF0NjY5NGpPYndPVjkxdlN0SnMzWTdQVjN2bmFmV3NTN2I3SEdiV3lhZktQNmhEeVY3UnpuZXY1N2RFdlFB?oc=5",
       "published": "2026-10-27T07:00:00+00:00",
       "source": "FXStreet",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI",
-        "Supply"
-      ]
-    },
-    {
-      "title": "WTI trades near $99.00, five-week highs amid escalating Middle East supply risks - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTlRmVE1HQWxvQkVSeG16eVQ3QVVmMlEyWTFYQnFxT1pnbTRjcW9tS0ZHRjY0Ni1tZHktTS1Hd000eC1nSWVlSEhtTEtiWVRrSGNTZ1hvLW5CYU5EVDgwS2RsTjR3aUxTeS1wOFVhU0ZDSkxQMENvNFdiZGQ4MW93MnRUSU9yYVJsNFktdGszbUcwSWhBZS1DZ0tqMzhZd3JXMEZ3OENxbE1aTDR2SkhTTmVYUjR5MjBNOTYwOXM2bjFicFJXNFQzNHNfMUxWUDVKbHZZZ1Utem5Xak0?oc=5",
-      "published": "2026-10-23T07:00:00+00:00",
-      "source": "www.tmgm.com",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI",
-        "Supply"
-      ]
-    },
-    {
-      "title": "Why Is the WTI Oil Price Rising More than Brent Intraday? - Rigzone",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR3RPMHJxdVplQUdTekZnQ0J6TG9kM3N1MGU1MDZ1bUxqRlFma2FZZDhvODJVRHVnQTZmRlBucGFXdVJPQ1ZsXzNyUFhoZXdkYzVnVmFjUlprWHo3Tm9VWS1ZZnVvRzBLUTlUOXhIM0w2UWpkY1BwSkowZnJCbmhkV3pteVhyakRxaWNIMWMxSE9sMWZkLUFNX1ZQRXhIMmR5dTZaeW9HRUJYMXJTQ0dvajZ2MA?oc=5",
-      "published": "2026-10-20T07:00:00+00:00",
-      "source": "Rigzone",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "Oil Daily Trading Guide: How to Read WTI Price Signals - FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXJkZEM1MEpJT3QxaUI2OWtnX1lQVE5TelZpZDJnY0ppc0tVR1pQa0Y0T0NJNU5jblZmN3RnRmxkT2tPWmJicWxfZ0xocjlCNk1lbVlCUmZIU1piZEJucURhRlpVT09QcV9Bb0NTN0VJXzBxcHJ6MTVwY3V5eEtGc05zYmZ4Y0I5eDctS3pjOG4?oc=5",
-      "published": "2026-10-20T07:00:00+00:00",
-      "source": "FinanceFeeds",
-      "category": "Crude Oil",
-      "tags": [
-        "WTI"
-      ]
-    },
-    {
-      "title": "Oil prices settle mixed, focus on US-Russia diesel deal, Saudi Yemen attacks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2sxWTVlekZ2bXloVXNiOUltMm5iODVOMW9NTUo4Q016ZU02OFQ5TU9relFTcUZSaW8xV0c2YmNVbE5jWW5uQjhKeXNKaWxBcE92SU1fQUU0R2RVamdNUzRhTER3NzEzMFUtRVd3bzVnZ1g0ZmtRek95VHdYbVNNMmNacmlDd3dLTThmaGF2VVJDYTc4c1hQeUZfX0ZGQzZjTXlpLU52U3JuUGpjOHJjWndoS19LandSX0dtMmdUMzNKZw?oc=5",
-      "published": "2026-10-13T07:00:00+00:00",
-      "source": "Reuters",
       "category": "Crude Oil",
       "tags": [
         "WTI",
