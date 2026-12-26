@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:55:41.149245+00:00",
+  "generated_at": "2026-12-26T00:53:05.603880+00:00",
   "method": "Free rule-based market intelligence recalculated from the live crude-oil headline feed. No paid API or AI API required.",
   "periods": {
     "24h": {
@@ -34,9 +34,9 @@
     "1m": {
       "label": "NEXT 1 MONTH",
       "bias": "Neutral",
-      "score": 55,
+      "score": 56,
       "confidence": "High",
-      "summary": "Recent crude-oil headlines remain mixed, with 28 materially relevant signals in the selected window. WTI direction can change quickly as OPEC+, inventories, demand and geopolitical supply risks develop.",
+      "summary": "Recent crude-oil headlines remain mixed, with 29 materially relevant signals in the selected window. WTI direction can change quickly as OPEC+, inventories, demand and geopolitical supply risks develop.",
       "bullish_case": "Supply disruption, tighter inventories, OPEC+ restraint or geopolitical escalation would strengthen the upside case.",
       "bearish_case": "Higher production, inventory builds, weaker demand or easing geopolitical risk would strengthen the downside case.",
       "drivers": [
@@ -45,7 +45,7 @@
         "Inventories",
         "Opec+ Policy"
       ],
-      "headline_count": 28
+      "headline_count": 29
     }
   }
 }
